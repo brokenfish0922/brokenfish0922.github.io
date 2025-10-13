@@ -2295,3 +2295,36 @@ footer {
         font-size: 2.1em;
     }
 }
+
+/* --- 歌曲歌詞樣式 (修正版) --- */
+.lyrics-container {
+    margin: 2.5em auto;
+    padding: 30px 40px; /* 微調內部留白，讓版面更舒適 */
+    max-width: 700px;
+    text-align: center;
+    background-color: #f8f9fa;
+    border-left: 5px solid var(--primary-blue);
+    border-radius: 0 8px 8px 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* 歌詞的每一個段落 (Stanza) */
+.lyrics-container .stanza {
+    margin-bottom: 2.5em; /* 稍微加大段落間距，效果更明顯 */
+}
+
+.lyrics-container .stanza:last-child {
+    margin-bottom: 0;
+}
+
+/* 
+  【關鍵修正】
+  我們使用更精確的選擇器 ( .lyrics-container .stanza p ) 
+  來覆蓋掉 .novel-chapter p 的樣式，並重設歌詞「每一行」的底部間距。
+*/
+.lyrics-container .stanza p {
+    font-size: 1.1em;
+    line-height: 1.9; /* 調整行高以獲得最佳視覺效果 */
+    color: var(--text-dark);
+    margin-bottom: 0.6em; /* 將行間距縮小，讓段落感更清晰 */
+}
