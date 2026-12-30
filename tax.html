@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#E67E22">
+    <title>日本退稅新制指南 - 平台操作、防盜刷與名古屋中部機場領現全攻略</title>
+    <style>
+        /* 引入網路字體，延續 8974.html 的柔和閱讀風格 */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap');
+
+        /* --- 基本樣式重設與全域設定 (完全參照 8974.html 配色) --- */
+        :root {
+            --primary-color: #E67E22; /* 主題橘色 */
+            --secondary-color: #D9534F; /* 輔助紅色，用於點綴 */
+            --text-color: #333333; /* 主要文字顏色 */
+            --light-text-color: #666666; /* 次要文字顏色 */
+            --bg-color: #F8F9FA; /* 頁面背景色 */
+            --card-bg-color: #FFFBF5; /* 卡片背景色 */
+            --border-color: #FADCB9; /* 邊框/分隔線顏色 */
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- 區塊通用樣式 --- */
+        .content-section {
+            background-color: var(--card-bg-color);
+            border-radius: 16px;
+            padding: 2.5rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- 標題樣式 --- */
+        h1, h2, h3, h4 {
+            font-weight: 700;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            color: var(--text-color);
+            text-align: center;
+            margin-bottom: 0.75rem;
+        }
+
+        h2.section-subtitle {
+            font-size: 1.25rem;
+            color: var(--light-text-color);
+            font-weight: 400;
+            text-align: center;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        h2.section-title {
+            font-size: 1.85rem;
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--border-color);
+            position: relative;
+        }
+
+        h2.section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 2px;
+            background-color: var(--primary-color);
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            color: var(--primary-color);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        h3:first-of-type {
+            margin-top: 0;
+        }
+
+        p {
+            margin-bottom: 0.85rem;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* --- 連結樣式 --- */
+        a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dashed var(--secondary-color);
+            transition: color 0.3s, border-bottom-color 0.3s;
+            word-break: break-all;
+        }
+
+        a:hover {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
+        }
+
+        /* --- 快速導覽膠囊 --- */
+        .toc-nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.6rem;
+            margin-top: 1.25rem;
+            padding-top: 1.25rem;
+            border-top: 1px dashed var(--border-color);
+        }
+
+        .toc-link {
+            display: inline-block;
+            background-color: #ffffff;
+            color: var(--primary-color);
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            padding: 0.35rem 0.9rem;
+            font-size: 0.92rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.25s ease;
+            word-break: keep-all;
+        }
+
+        .toc-link:hover {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        /* --- 卡片網格 (沿用 8974.html) --- */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card {
+            background-color: #ffffff;
+            border: 1px solid #f0eadd;
+            border-radius: 12px;
+            padding: 1.4rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .feature-card h4 {
+            font-size: 1.15rem;
+            color: var(--primary-color);
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid #f7efe5;
+        }
+
+        .feature-card ul,
+        .feature-card ol,
+        .content-list {
+            padding-left: 1.35rem;
+            list-style-position: outside;
+        }
+
+        .feature-card li,
+        .content-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card li:last-child,
+        .content-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* --- 提示框 / 重點提醒卡 --- */
+        .callout-box {
+            background-color: #ffffff;
+            border: 1px solid #f0eadd;
+            border-left: 5px solid var(--primary-color);
+            border-radius: 12px;
+            padding: 1.25rem 1.5rem;
+            margin: 1.25rem 0;
+        }
+
+        .callout-box.alert {
+            border-left-color: var(--secondary-color);
+            background-color: #fffafa;
+        }
+
+        .callout-title {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.08rem;
+        }
+
+        .callout-box.alert .callout-title {
+            color: var(--secondary-color);
+        }
+
+        /* --- 表格樣式 --- */
+        .table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            border-radius: 12px;
+            border: 1px solid #f0eadd;
+            background-color: #ffffff;
+            margin: 1rem 0 1.5rem 0;
+        }
+
+        table.styled-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.94rem;
+            text-align: left;
+            min-width: 640px;
+        }
+
+        table.styled-table.wide-table {
+            min-width: 820px;
+        }
+
+        table.styled-table thead tr {
+            background-color: var(--primary-color);
+            color: #ffffff;
+        }
+
+        table.styled-table th {
+            padding: 0.9rem 1rem;
+            font-weight: 700;
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
+            vertical-align: middle;
+        }
+
+        table.styled-table th:last-child {
+            border-right: none;
+        }
+
+        table.styled-table td {
+            padding: 0.85rem 1rem;
+            border-bottom: 1px solid #f0eadd;
+            border-right: 1px solid #f5efe6;
+            vertical-align: top;
+        }
+
+        table.styled-table td:last-child {
+            border-right: none;
+        }
+
+        table.styled-table tbody tr:nth-child(even) {
+            background-color: #FFFDF9;
+        }
+
+        table.styled-table tbody tr:hover {
+            background-color: #FFF6EA;
+        }
+
+        table.styled-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* --- 標籤與徽章 --- */
+        .badge {
+            display: inline-block;
+            padding: 0.15rem 0.55rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-right: 0.25rem;
+        }
+
+        .badge-orange {
+            background-color: #FDEBD0;
+            color: #B95B0E;
+        }
+
+        .badge-red {
+            background-color: #FADBD8;
+            color: #A93226;
+        }
+
+        .badge-green {
+            background-color: #D4EFDF;
+            color: #1E8449;
+        }
+
+        /* --- 雙欄對比 / 資訊列 --- */
+        .info-list {
+            display: grid;
+            grid-template-columns: 160px 1fr;
+            gap: 0.9rem 1.5rem;
+            background-color: #ffffff;
+            border: 1px solid #f0eadd;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .info-list dt {
+            font-weight: 700;
+            color: var(--primary-color);
+            text-align: right;
+            padding-right: 1.25rem;
+            position: relative;
+        }
+
+        .info-list dt::after {
+            content: ':';
+            position: absolute;
+            right: 0.5rem;
+        }
+
+        .info-list dd {
+            margin-left: 0;
+        }
+
+        /* --- 截圖專區外框強化 --- */
+        .screenshot-box {
+            border: 2px dashed var(--primary-color);
+            background-color: #ffffff;
+            border-radius: 14px;
+            padding: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .step-tag {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border-radius: 8px;
+            padding: 0.2rem 0.65rem;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 0.6rem;
+        }
+
+        .highlight-text {
+            color: var(--secondary-color);
+            font-weight: 700;
+        }
+
+        /* --- 頁尾返回頂部 --- */
+        .back-to-top {
+            text-align: center;
+            margin: 1rem 0 2rem;
+        }
+
+        .back-to-top a {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border: none;
+            border-radius: 999px;
+            padding: 0.6rem 1.6rem;
+            font-weight: 700;
+            box-shadow: 0 4px 10px rgba(230, 126, 34, 0.25);
+        }
+
+        .back-to-top a:hover {
+            background-color: var(--secondary-color);
+            color: #ffffff;
+            border: none;
+        }
+
+        /* --- 響應式設計 (參照 8974.html) --- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            .content-section {
+                padding: 1.5rem 1rem;
+                margin-bottom: 1.5rem;
+            }
+            h1 { font-size: 2rem; }
+            h2.section-subtitle { font-size: 1.08rem; }
+            h2.section-title { font-size: 1.5rem; }
+            h3 { font-size: 1.2rem; }
+
+            .feature-grid,
+            .feature-grid-2 {
+                grid-template-columns: 1fr;
+            }
+
+            .info-list {
+                grid-template-columns: 1fr;
+                gap: 0.4rem;
+                padding: 1.1rem;
+            }
+
+            .info-list dt {
+                text-align: left;
+                padding-right: 0;
+                border-bottom: 1px solid var(--border-color);
+                padding-bottom: 0.35rem;
+            }
+
+            .info-list dt::after {
+                content: '';
+            }
+
+            .info-list dd {
+                padding-bottom: 0.85rem;
+            }
+
+            .screenshot-box {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body id="top">
+
+    <div class="container">
+
+        <!-- 標題與快速導覽 -->
+        <header id="hero" class="content-section">
+            <h1>日本退稅新制指南</h1>
+            <h2 class="section-subtitle">
+                涵蓋合作店家總覽、五大退稅平台操作、玉山熊本熊卡防盜刷守則、手機漫遊分工與名古屋中部國際機場（NGO）離境領現全流程。
+            </h2>
+            <nav class="toc-nav" aria-label="章節快速導覽">
+                <a href="#stores" class="toc-link">1. 店家配合總覽</a>
+                <a href="#platforms" class="toc-link">2. 平台總覽與教學</a>
+                <a href="#credit-card" class="toc-link">3. 信用卡與防盜刷</a>
+                <a href="#phone-plan" class="toc-link">4. APP與漫遊分工</a>
+                <a href="#cash-refund" class="toc-link">5. 機場現金退稅</a>
+                <a href="#checklist-check" class="toc-link">6. 免稅清單檢查</a>
+                <a href="#ngo-airport" class="toc-link">7. 中部機場動線與機台</a>
+                <a href="#summary-cards" class="toc-link">8. 一頁式總表與防呆清單</a>
+            </nav>
+        </header>
+
+        <!-- 區塊 1: 配合退稅業者與店家現況 -->
+        <section id="stores" class="content-section">
+            <h2 class="section-title">1. 已明確確認配合業者的店家（依連鎖體系或實體回報）</h2>
+
+            <div class="table-wrapper">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 26%;">店家名稱</th>
+                            <th style="width: 22%;">配合退稅業者</th>
+                            <th style="width: 52%;">備註與手續費參考</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>駿河屋 本店 駿河屋ビル</strong></td>
+                            <td>J-TaxRefund 或 JPrefund</td>
+                            <td>駿河屋部分門市同時提供兩種選擇（J-TaxRefund 手續費約 4%、JPrefund 約 1.5%），結帳時可留意櫃檯立牌或收據 QR Code。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>スギドラッグ</strong></td>
+                            <td>Global Blue</td>
+                            <td>スギ藥局（SUGI 藥局）全體系配合 Global Blue，且官方已宣布<strong>免退稅手續費（0%）</strong>。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>アニメイト イオンモール甲府昭和</strong></td>
+                            <td>Ocean Tax Refund</td>
+                            <td>安利美特（Animate）連鎖體系配合 Ocean（歐尚），手續費約 2.1%（退信用卡另計提領手續費）。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>指南針（らしんばん）永旺夢樂城甲府昭和店</strong></td>
+                            <td>JPrefund</td>
+                            <td>指南針連鎖體系配合 JPrefund（採定額手續費約 320 日圓；若該店併入永旺夢樂城集中退稅櫃檯，則依商場規定為準）。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bic Camera 名古屋 JR Gate Tower 店</strong></td>
+                            <td>J-TaxRefund</td>
+                            <td>Bic Camera 全體系配合 J-TaxRefund，且由店家全額吸收手續費（<strong>0%手續費</strong>）。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ユニクロ 名古屋エスカ店</strong></td>
+                            <td>J-TaxRefund</td>
+                            <td>UNIQLO 全體系配合 J-TaxRefund，手續費約 1%。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>其餘店家與商場現況說明</h3>
+            <div class="feature-grid-2">
+                <div class="feature-card">
+                    <h4>綿半スーパーセンター 富士河口湖店</h4>
+                    <p><strong>現況說明：</strong>該店官方頁面已標示為「TAX FREE SHOP（免稅店）」，但因屬於地方型居家生活與生鮮超市，網路上尚未有配合退稅業者的回報紀錄，需於結帳時依收據 QR Code 確認。</p>
+                </div>
+                <div class="feature-card">
+                    <h4>ORIHICA MARK IS 靜岡店</h4>
+                    <p><strong>現況說明：</strong>ORIHICA（AOKI 集團旗下西服）及商場 MARK IS 靜岡目前在各大退稅資料庫中皆列為「待確認」名單，建議結帳前先確認店內是否支援免稅及配合之系統。</p>
+                </div>
+                <div class="feature-card">
+                    <h4>P.S.FA イオンモール浜松志都呂店</h4>
+                    <p><strong>現況說明：</strong>P.S.FA 個別門市的退稅業者尚未有公開紀錄；若該店適用「イオンモール（AEON MALL）永旺夢樂城」的集中退稅系統，則可能為 <strong>JPrefund</strong>，實際仍以結帳收據為準。</p>
+                </div>
+                <div class="feature-card">
+                    <h4>Montbell（依分店或商場規定而異）</h4>
+                    <p><strong>PIE VAT</strong>，店家可能收取 2%~3%手續費，PIE VAT 主打純數位化 App／網頁操作，<strong>不提供機場領現金選項</strong>，僅能退回信用卡或電子帳戶。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊 2: 四大/五大退稅平台總覽與綁卡操作教學 -->
+        <section id="platforms" class="content-section">
+            <h2 class="section-title">四大退稅平台總覽與註冊入口</h2>
+
+            <div class="table-wrapper">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 18%;">平台名稱</th>
+                            <th style="width: 38%;">官方註冊／查詢入口</th>
+                            <th style="width: 20%;">能否在台灣先註冊？</th>
+                            <th style="width: 24%;">機場領現（中部機場）</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Global Blue</strong></td>
+                            <td>官網 <a href="https://www.globalblue.com/zh" target="_blank" rel="noopener noreferrer">https://www.globalblue.com/zh</a> 或下載 <strong>Shop Tax Free</strong> App</td>
+                            <td><strong>可以</strong>（強烈建議先裝好）</td>
+                            <td>支援（Cash Japan 櫃台，收 10% 手續費，上限 ¥500）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JPrefund</strong></td>
+                            <td>官網 <a href="https://jprefund.com/" target="_blank" rel="noopener noreferrer">https://jprefund.com/register/privacy-policy</a>（無 App，純網頁）</td>
+                            <td><strong>可以</strong>（流程最繁瑣，務必在台灣先辦）</td>
+                            <td>支援（Cash Japan 櫃台，需先上網登錄才可領）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>J-TaxRefund</strong></td>
+                            <td>官網 <a href="https://j-taxrefund.com/" target="_blank" rel="noopener noreferrer">https://j-taxrefund.com/</a>（無 App，純網頁）</td>
+                            <td>需有首筆消費收據才可註冊</td>
+                            <td>支援（Cash Japan 櫃台，收 10% 手續費）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ocean Tax Refund</strong></td>
+                            <td>客服與說明中心 Ocean 歐尚退稅（無 App，掃收據 QR Code 進入）</td>
+                            <td>需有首筆消費收據才可註冊</td>
+                            <td><strong>不支援</strong>（僅限線上提領至信用卡或帳戶）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>PIE VAT</strong></td>
+                            <td>在手機應用程式商店下載 <strong>PIE VAT</strong> App（支援繁體中文介面），建立帳號並完成拍攝護照與身分驗證</td>
+                            <td><strong>可以</strong></td>
+                            <td><strong>不支援</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>各平台綁卡操作教學</h3>
+            <div class="feature-grid-2">
+                <div class="feature-card">
+                    <h4>① Global Blue（スギ藥局配合）</h4>
+                    <p>先在手機下載 App 完成註冊並綁定 JCB 卡，到店結帳掃護照後，系統會自動抓取紀錄，無需逐筆掃碼。</p>
+                </div>
+                <div class="feature-card">
+                    <h4>② JPrefund（駿河屋、指南針、永旺夢樂城配合）</h4>
+                    <p><strong>出發前在台灣完成註冊與綁卡：</strong>註冊好之後，在日本消費完<strong>務必掃描收據上的 QR Code</strong>（或手動輸入 20 位交易號碼）將該筆消費歸戶。即使您打算在機場領現金，JPrefund 也規定<strong>必須先上網註冊並選擇「機場領現」</strong>，直接衝去櫃台是無法領取的。</p>
+                </div>
+                <div class="feature-card">
+                    <h4>③ J-TaxRefund（駿河屋、Bic Camera、UNIQLO 配合）</h4>
+                    <p>系統規定消費隔天起 180 天內完成登記即可。您在店內拿到第一張 J-TaxRefund 收據後，回飯店連上 Wi-Fi 再掃碼建立帳號、綁定卡片即可。</p>
+                </div>
+                <div class="feature-card">
+                    <h4>④ Ocean Tax Refund 歐尚（Animate 安利美特配合）</h4>
+                    <p><strong>離境後必須「手動點擊提領」：</strong>Ocean 與其他三家不同，海關核准後<strong>不會自動入帳</strong>，必須在 <strong>180 天內</strong> 登入網頁點擊「提領」，逾期金額會直接作廢。</p>
+                </div>
+            </div>
+
+            <div class="feature-card" style="margin-bottom: 1.5rem;">
+                <h4>(5) PIE VAT（Montbell）</h4>
+                <ul class="content-list">
+                    <li><strong>下載與註冊：</strong>在手機應用程式商店下載 <strong>PIE VAT</strong> App（支援繁體中文介面），建立帳號並完成拍攝護照與身分驗證。</li>
+                    <li><strong>結帳與掃碼：</strong>
+                        <ol style="margin-top: 0.4rem;">
+                            <li>結帳時出示實體護照，先付含稅金額，店員會給您購物收據與一張印有<strong>專屬代碼／QR Code</strong> 的退稅單。</li>
+                            <li>在商場退稅櫃檯或連上先生手機熱點後，打開 PIE VAT App 點選新增申請，掃描退稅單 <strong>QR Code（或輸入代碼）並依指示拍攝收據</strong>，將該筆消費歸戶到 App 中。</li>
+                            <li><strong>核對金額：</strong>掃入後立刻在 App 畫面確認「未稅購買金額」與「預計退稅額」是否正確（避免店員漏刷）。</li>
+                        </ol>
+                    </li>
+                    <li><strong>線上申請提領與手續費明細（回台灣用 Wi-Fi 處理即可）：</strong>
+                        <p style="margin-top: 0.4rem;">離境且海關核准紀錄同步後（通常出境後數小時內更新），打開 PIE VAT App 進入「錢包／提領」設定收款方式：</p>
+                        <ul>
+                            <li><strong>手續費結構（兩階段扣款）：</strong>
+                                <ol>
+                                    <li>PIE VAT 服務手續費：商品未稅金額的 <strong>1.5%~3.0%</strong>（依店家合約而定，例如三井 Outlet 約 1.5%、Montbell 約 2%~3%）。</li>
+                                    <li>提領手續費：商品未稅金額的 <strong>0.28%~0.36%</strong>。</li>
+                                </ol>
+                            </li>
+                            <li><strong>推薦選「信用卡退款」：</strong>支援 Visa、Mastercard、JCB 等信用卡（預計 5~10 個工作天入帳）。設定目標貨幣時，若選項有<strong>「日圓（JPY）」</strong>請優先選日圓，搭配太太的玉山熊本熊 JCB 雙幣卡最能減少匯差。</li>
+                            <li><strong>避免選銀行電匯：</strong>台灣銀行端會收取高額國外匯入款手續費，小額退稅會倒賠。</li>
+                            <li><strong>玉山 Wallet 安全鎖配合：</strong>在 App 綁定熊本熊卡驗證時，先暫時開啟玉山 Wallet 的「國外線上交易」，設定完成後立刻再關閉鎖定即可。</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="callout-box">
+                <div class="callout-title">共通注意事項：海外收簡訊（3D 驗證）</div>
+                <p>日本當地才要註冊的 J-TaxRefund 與 Ocean 在綁定信用卡時，台灣發卡銀行幾乎都會發送 <strong>3D 驗證簡訊（OTP）</strong>。若您在日本使用純上網 eSIM，請記得開啟台灣實體 SIM 卡的漫遊功能（關閉行動數據漫遊僅收簡訊是免費的），以免收不到驗證碼而綁卡失敗。</p>
+            </div>
+        </section>
+
+        <!-- 區塊 3: 綁信用卡退稅 & 信用卡盜刷情況 -->
+        <section id="credit-card" class="content-section">
+            <h2 class="section-title">&lt;綁信用卡退稅&gt; 與防盜刷守則</h2>
+
+            <h3>如果要綁信用卡退稅，哪些步驟「一定要在日本做」 vs. 哪些「可以回台灣再做」？</h3>
+            <div class="feature-grid-2">
+                <div class="feature-card">
+                    <span class="badge badge-red">絕對必須在日本做</span>
+                    <h4 style="margin-top: 0.4rem;">機場海關掃護照</h4>
+                    <p>在您從名古屋中部機場離境、托運行李前，無論您是否已經掃過收據 QR Code 註冊帳號，都必須先去海關 KIOSK 機台刷護照。只要海關系統有記錄到「您的護照已合法帶免稅品出境」，這筆退稅資格就已經鎖定成功了（千萬不能把這步留到回台灣，出境後就無法補辦）。</p>
+                </div>
+                <div class="feature-card">
+                    <span class="badge badge-green">可以回台灣再做</span>
+                    <h4 style="margin-top: 0.4rem;">掃收據 QR Code 綁卡／提領</h4>
+                    <p>當您回到台灣、連上家裡穩定的 Wi-Fi 後，再拿出在日本保留的退稅收據，掃描上面的 QR Code 登入網頁，填寫退款方式（例如綁定台灣信用卡），退稅平台就會根據日本海關回傳的「已出境紀錄」撥款給您。</p>
+                </div>
+            </div>
+
+            <h3>如果要綁信用卡退稅，4 大平台「回台灣處理」規則</h3>
+            <div class="table-wrapper">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 16%;">平台名稱</th>
+                            <th style="width: 24%;">對應店家（您的行程）</th>
+                            <th style="width: 20%;">能否回台灣再掃碼處理？</th>
+                            <th style="width: 40%;">回台灣後的具體操作與期限</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>J-TaxRefund</strong></td>
+                            <td>Bic Camera、UNIQLO、駿河屋</td>
+                            <td><strong>可以（最推薦回台再辦）</strong></td>
+                            <td>消費隔天起 <strong>180 天內</strong>，回台灣掃收據 QR Code 建立帳號並綁定信用卡（建議綁 Mastercard 或 JCB）即可自動撥款。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ocean 歐尚</strong></td>
+                            <td>Animate 安利美特</td>
+                            <td><strong>可以（且必須回台手動領）</strong></td>
+                            <td>消費後 <strong>180 天內</strong>，回台灣掃收據 QR Code 累積所有消費，等海關出境核准狀態更新後，<strong>手動點擊「提領」</strong>至信用卡。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Global Blue</strong></td>
+                            <td>スギ藥局</td>
+                            <td><strong>建議出發前就先辦好</strong></td>
+                            <td>只要在台灣先下載 App 綁好 JCB 卡，到店刷護照後系統會自動連線，完全不用掃收據 QR Code，海關過關後自動入帳。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JPrefund</strong></td>
+                            <td>指南針、永旺夢樂城</td>
+                            <td><span class="highlight-text">⚠️ 不建議拖到回台</span></td>
+                            <td>雖然也有線上補登期限，但若您打算在機場領現金，就「必須」在去機場機台前先掃碼註冊；且註冊需人臉辨識與試刷，建議出發前在台灣就先註冊好。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>信用卡盜刷情況</h3>
+            <p><strong>玉山熊本熊雙幣卡</strong>本身並沒有比較容易被盜刷，反而是最適合用來綁定日本退稅的卡片之一；近期傳出盜刷災情的主因，在於部分退稅平台登錄時必須輸入「卡號+效期+背面 3 碼安全碼（CVV）」，一旦平台資安外洩或誤點釣魚連結，卡片資料就會被整組拿去網購盜刷。</p>
+            <p>由於玉山銀行的數位安全控制功能非常完整，只要善用 <strong>「玉山 Wallet」</strong>的交易鎖定功能，就能在享受 JCB 日圓原幣入帳（無匯差）的同時，把盜刷風險降到最低。</p>
+
+            <h3>1. 近期日本退稅盜刷的 2 大真實原因</h3>
+            <div class="callout-box alert">
+                <ul class="content-list">
+                    <li><strong>退稅網站索取完整卡片資訊：</strong>2026 年 11 月新制上路後，許多退稅平台在綁定時會要求輸入信用卡背面 3 碼安全碼並進行試刷驗證；近期台灣已出現多起旅客在登記退稅平台（如 J-TaxRefund）幾天後，卡片隨即在半夜遭盜刷購買高單價 3C 的案例。</li>
+                    <li><strong>假冒退稅通知的釣魚簡訊與信件：</strong>詐騙集團會發送「退稅失敗、請重新驗證卡片」的假簡訊或 Email，誘導旅客在假網頁輸入卡號與簡訊 OTP 驗證碼。</li>
+                </ul>
+            </div>
+
+            <h3>2. 綁定「玉山熊本熊雙幣卡」的 5 大防盜刷守則</h3>
+            <div class="feature-grid-2">
+                <div class="feature-card">
+                    <h4>① 綁卡驗證一完成，立刻關閉「國內+國外線上交易」（最關鍵！）</h4>
+                    <ul>
+                        <li><strong>不要只關「國外交易」：</strong>根據近期盜刷案例分析，歹徒取得資料後常直接刷台灣本地的購物網站（例如台灣 Apple 官網）。因此必須將「國內線上交易」與「國外線上交易」兩個開關同時關閉。</li>
+                        <li><strong>鎖卡不影響退稅入帳：</strong>關閉線上刷卡功能只會阻擋「扣款消費」，退稅平台後續將日圓退回您帳戶屬於「商店退款（Credit）」，完全不會被擋下。</li>
+                        <li><strong>玉山 Wallet 操作路徑：</strong>開啟 <strong>玉山 Wallet App</strong> → 點選右下角「我的」 → 右上角「卡片管理」（或首頁「信用卡總覽」 → 「卡片安全鎖」） → 選擇熊本熊卡 → <strong>取消勾選「國內線上交易」與「國外線上交易」</strong>（回台灣後連「國外實體交易」也一併關閉）。</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h4>② 控管玉山外幣帳戶的「日圓活存餘額」</h4>
+                    <ul>
+                        <li><strong>避免帳戶放過多日圓：</strong>玉山熊本熊雙幣卡的海外消費會直接從您連結的玉山日圓外幣帳戶扣款。建議出國前只把這趟旅行預計要花的日圓留在該活存帳戶內，多餘的日圓可先轉入其他外幣子帳戶或定存，即使發生極端狀況也能控制最大風險。</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h4>③ 落實「刷 A 卡、退 B 卡」</h4>
+                    <ul>
+                        <li><strong>付款與收款分開：</strong>在日本實體店面結帳時，正常使用實體感應或插卡付款（實體刷卡不會洩漏背面安全碼）；需要輸入安全碼的線上退稅平台，統一集中在熊本熊卡並立刻上鎖，這樣萬一需要換卡，也不會影響到您平時在台灣綁定水電、訂閱服務的主力信用卡。</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <h4>④ 嚴防釣魚網站，只掃「紙本收據 QR Code」</h4>
+                    <ul>
+                        <li><strong>不點任何簡訊或 Email 連結：</strong>辦理退稅時，只透過手機相機掃描店家印給您的紙本收據 QR Code，或自行開啟官方 App（如 Global Blue）操作。凡是要求您「重新輸入卡號與簡訊驗證碼以領取退稅」的訊息一律是詐騙。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="feature-card" style="margin-bottom: 1.5rem;">
+                <h4>⑤ 綁定玉山 LINE 官方帳號即時通知</h4>
+                <ul class="content-list">
+                    <li><strong>第一時間掌握異常：</strong>出發前確認已綁定「玉山銀行 LINE 官方帳號」並開啟消費推播。一旦出現任何異常試刷通知，直接在 App 內一鍵停卡並致電客服列為爭議款項即可。</li>
+                </ul>
+            </div>
+
+            <div class="callout-box">
+                <div class="callout-title">給您這趟行程的折衷建議</div>
+                <p>如果您希望兼顧安全性與省手續費，可以採取<strong>「分流策略」</strong>：</p>
+                <ul class="content-list">
+                    <li><strong>スギ藥局 (Global Blue) 與 Animate (Ocean)：</strong>綁定玉山熊本熊卡，完成綁卡驗證後立刻在玉山 Wallet 關閉國內外線上交易。這樣スギ藥局可實拿 100% 免手續費退稅，Animate 也能順利領回退款。</li>
+                    <li><strong>Bic Camera、UNIQLO、駿河屋 (J-TaxRefund)：</strong>因為近期資安疑慮通報多集中在此平台，若您不想留卡號，這幾家直接保留收據，回程在中部機場 Cash Japan 機台掃護照領日圓現金（等於花 10% 手續費買個安心）。</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 區塊 4: APP 安裝與網路漫遊分享建議 -->
+        <section id="phone-plan" class="content-section">
+            <h2 class="section-title">APP 安裝與網路漫遊分享建議</h2>
+
+            <div class="callout-box">
+                <p>最適合你們的手機分工方式是：<strong>「主要 App 裝在太太手機（方便收驗證簡訊與操作玉山 Wallet 鎖卡），白天在店外需要連網確認時，由先生開熱點分享 30 秒；其餘統一晚上回飯店用 Wi-Fi 處理。」</strong></p>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <span class="step-tag">1. 出發前在台灣</span>
+                    <h4>使用家中 Wi-Fi 一次搞定</h4>
+                    <p>建議把需要事前註冊的項目全部做在太太手機上，因為她的護照、實體卡片、銀行驗證簡訊以及玉山 Wallet 都在這支手機裡：</p>
+                    <ul>
+                        <li><strong>太太手機：</strong>
+                            <ol style="margin-top: 0.3rem;">
+                                <li>下載 Global Blue (Shop Tax Free) App，用太太的護照註冊，並綁定太太的玉山熊本熊卡。</li>
+                                <li>打開瀏覽器註冊 JPrefund 帳號（拍太太護照、太太本人自拍人臉辨識、綁定熊本熊卡）。</li>
+                                <li><strong>【關鍵防盜刷】</strong>上述兩者綁卡驗證完成後，立刻打開太太手機的 <strong>玉山 Wallet</strong>，把熊本熊卡的「國內線上交易」與「國外線上交易」關閉。</li>
+                            </ol>
+                        </li>
+                        <li style="margin-top: 0.5rem;"><strong>先生手機：</strong>只要確保日本漫遊開通，並把「個人熱點」密碼設簡單一點（方便隨時分享給太太）即可。</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <span class="step-tag">2. 日本白天購物時</span>
+                    <h4>太太無網路的應對做法</h4>
+                    <p>白天在各家店鋪購物時，其實 90% 的情況不需要網路，只有在特定幾家店需要先生開熱點支援：</p>
+                    <ol>
+                        <li><strong>結帳與初步核對（完全不用網路）：</strong>
+                            <ul>
+                                <li>全部拿太太的實體護照給店員刷免稅。</li>
+                                <li>拿到紙本退稅單後，先用肉眼核對單據上的<strong>「未稅金額（税抜）有超過 ¥5,000」</strong>且商品件數正確。</li>
+                            </ul>
+                        </li>
+                        <li><strong>需要即時連網確認的店家（先生開熱點 30 秒）：</strong>
+                            <ul>
+                                <li><strong>スギ藥局 (Global Blue)：</strong>結帳後走出店外，先生開啟個人熱點讓太太連上，太太打開 Global Blue App 重整畫面，確認有跳出該筆消費紀錄即可關掉熱點（耗時不到 30 秒）。</li>
+                                <li><strong>指南針／永旺 (JPrefund)：</strong>結帳後連上先生熱點，用太太手機掃描收據 QR Code 將消費歸戶並確認金額無誤（若你們這家決定改走機場領現金，也務必在此時勾選機場領現）。</li>
+                            </ul>
+                        </li>
+                        <li><strong>其餘店家 (J-TaxRefund、Ocean)：</strong>如 Bic Camera、UNIQLO、駿河屋、Animate，白天拿到紙本 QR Code 收據後直接收進資料夾即可，完全不需要在外面浪費時間掃碼。</li>
+                    </ol>
+                </div>
+
+                <div class="feature-card">
+                    <span class="step-tag">3. 晚上回旅館後</span>
+                    <h4>連旅館 Wi-Fi 慢慢處理</h4>
+                    <p>晚上回到飯店連上免費 Wi-Fi 後，再用太太手機統一整理當天的收據（即使當天累了沒弄，這兩家也都可以留到台灣再掃）：</p>
+                    <ul>
+                        <li><strong>掃描 QR Code 歸戶：</strong>用太太手機掃描當天拿到的 Animate (Ocean 歐尚) 與 Bic Camera／UNIQLO／駿河屋 (J-TaxRefund) 收據 QR Code 登入帳號。</li>
+                        <li><strong>綁卡與鎖卡配合：</strong>
+                            <ul>
+                                <li>若在飯店要幫 J-TaxRefund 綁定熊本熊卡，先打開太太的 <strong>玉山 Wallet</strong> 暫時開啟「國外線上交易」 → 綁卡並完成簡訊驗證 → 綁好後<strong>立刻再把線上交易鎖起來</strong>。</li>
+                                <li>（註：如果決定 J-TaxRefund 要去中部機場領現金，晚上連綁卡都不用做，收據收好即可。）</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="callout-box alert">
+                <div class="callout-title">⚠️ 給太太手機的漫遊設定小提醒</div>
+                <p>出發前請確認太太手機的設定為：<strong>「關閉行動數據漫遊（避免產生高額漫遊費）」</strong>但<strong>「保持台灣 SIM 卡開啟（不要開飛航模式）」</strong>。</p>
+                <ul class="content-list">
+                    <li>台灣門號在國外接收簡訊（SMS）是完全免費的。這樣萬一在日本當地需要綁卡或登入帳戶收銀行 3D 驗證碼時，太太的手機依然能正常收到簡訊（只要不撥打電話、不發簡訊就不會被收費）。</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 區塊 5: 現金退稅 -->
+        <section id="cash-refund" class="content-section">
+            <h2 class="section-title">&lt;現金退稅&gt; 中部機場領現全攻略</h2>
+
+            <p>如果您決定全部改用<strong>「中部機場機台提領日圓現金（Cash Japan）」</strong>，整個流程會單純許多，但有兩大關鍵前提必須先掌握：</p>
+            <div class="callout-box alert">
+                <ol class="content-list">
+                    <li><strong>Ocean Tax Refund（Animate 安利美特）完全不支援機場領現金</strong>，這家只能線上提領至信用卡。</li>
+                    <li>支援機場領現的三家（Global Blue、J-TaxRefund、JPrefund）之中，<strong>JPrefund 必須先上網註冊並設定「機場領現」才能去機台掃護照</strong>；而 Global Blue 與 J-TaxRefund 則完全不用註冊，直接去機台掃護照就能領錢。</li>
+                </ol>
+            </div>
+
+            <h3>1. 各平台「機場領現」前置準備對照表</h3>
+            <div class="table-wrapper">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 15%;">平台名稱</th>
+                            <th style="width: 20%;">對應店家（您的行程）</th>
+                            <th style="width: 15%;">能否在中部機場 Cash Japan 領現？</th>
+                            <th style="width: 34%;">出發前／到機場前「必須做的動作」</th>
+                            <th style="width: 16%;">領現手續費（額外扣除）</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Global Blue</strong></td>
+                            <td>スギ藥局</td>
+                            <td><strong>可以</strong></td>
+                            <td><strong>完全不用做任何事</strong>（免下載 App、免註冊、免掃收據 QR Code）。</td>
+                            <td>退稅額 10%（單筆上限 ¥500）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>J-TaxRefund</strong></td>
+                            <td>Bic Camera、UNIQLO、駿河屋</td>
+                            <td><strong>可以</strong></td>
+                            <td><strong>完全不用做任何事</strong>（免註冊、免掃收據 QR Code，但請妥善保留收據以防萬一）。</td>
+                            <td>退稅額 10%（無上限）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JPrefund</strong></td>
+                            <td>指南針、永旺夢樂城</td>
+                            <td><strong>可以</strong></td>
+                            <td><span class="highlight-text">⚠️ 必須先上網註冊並歸戶！</span>出發前在台灣先註冊帳號（需拍護照與自拍），在日本消費後掃描收據 QR Code 將消費加入帳號，並把退款方式設定為「機場領現」。</td>
+                            <td>退稅額 10%（無上限）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ocean 歐尚</strong></td>
+                            <td>Animate 安利美特</td>
+                            <td><span class="highlight-text">✖️ 不支援</span></td>
+                            <td>無法在機場領現金。只能掃收據 QR Code 註冊網頁帳號，離境後在 180 天內手動提領至信用卡。</td>
+                            <td>線上提領收未稅額 0.5%（低消 ¥180）</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>2. 「全程機場領現」四步驟時間軸懶人包</h3>
+            <div class="feature-grid-2">
+                <div class="feature-card">
+                    <span class="step-tag">第一步</span>
+                    <h4>在台灣出發前（5 分鐘搞定）</h4>
+                    <ul>
+                        <li>只需要打開 <strong>JPrefund 官網</strong> 完成註冊（拍護照、人臉自拍、填英文地址）並設定好退款方式。</li>
+                        <li>Global Blue 與 J-TaxRefund 完全不用管，也不用綁定任何信用卡。</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <span class="step-tag">第二步</span>
+                    <h4>在日本購物結帳時</h4>
+                    <ul>
+                        <li>在所有免稅店結帳時出示實體護照，店員將免稅資料上傳至日本海關系統。</li>
+                        <li><strong>特別動作（僅限 JPrefund 店家，如指南針、永旺）：</strong>結帳拿到收據後，用手機掃描收據上的 QR Code 登入 JPrefund 網頁，確認該筆消費已歸戶到您的帳號裡，且選擇「機場領現」。</li>
+                        <li>其他店家（スギ藥局、Bic Camera、UNIQLO、駿河屋）的退稅收據直接收進資料夾保管好即可。</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <span class="step-tag">第三步</span>
+                    <h4>在名古屋中部機場（T1）托運行李「前」</h4>
+                    <ul>
+                        <li>抵達第一航廈 3 樓出發大廳，在 <strong>E、F 報到櫃檯正前方</strong>找到「稅關 KIOSK（海關自助退稅機台）」。</li>
+                        <li>掃描護照確認呈現 <strong>綠燈（手續完成）</strong>（若紅燈則帶商品至後方海關人工櫃檯核對）。</li>
+                        <li>確認過關後，再把所有免稅商品裝箱拿去國泰航空櫃檯托運。</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <span class="step-tag">第四步</span>
+                    <h4>通過安檢與出境審查「後」—— 領日圓現金</h4>
+                    <ul>
+                        <li>完成出境審查進入免稅店管制區後向右轉，前往 <strong>19~20 號登機門方向</strong>的紅色 <strong>Cash Japan</strong> 自助領現機台。</li>
+                        <li>直接掃描您的護照，機台會自動抓出 Global Blue、J-TaxRefund、JPrefund 三家已核准的退稅紀錄（若您已在官網設定好 JPrefund）。</li>
+                        <li>確認螢幕上的金額（已扣除 10% 現金手續費，並以 50 日圓為單位四捨五入），機台就會直接吐出日圓現鈔（單筆上限 10 萬日圓，超過請轉往旁邊 20 號登機門的人工櫃檯）。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊 6: 免稅清單檢查方式 -->
+        <section id="checklist-check" class="content-section">
+            <h2 class="section-title">&lt;免稅清單檢查方式&gt;</h2>
+
+            <div class="feature-grid-2">
+                <div class="feature-card">
+                    <h4>① Global Blue（スギ藥局）</h4>
+                    <ul>
+                        <li><strong>核對紙本明細：</strong>結帳後先看店員給的 Global Blue 退稅單，確認上面的<strong>「購買金額（税抜／未稅）」有超過 ¥5,000</strong>，且件數與購物明細相符。</li>
+                        <li><strong>開啟 App 即時確認：</strong>若您已下載並登入 Shop Tax Free App，結帳刷護照後交易會自動同步；建議站在櫃檯旁重整 App 的「我的交易（My Transactions）」，確認畫面已跳出該筆紀錄且金額無誤。</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h4>② J-TaxRefund（Bic Camera、UNIQLO、駿河屋）</h4>
+                    <ul>
+                        <li><strong>核對 QR Code 退稅單：</strong>店員印出帶有 QR Code 的退稅明細單時，立刻確認單據上的<strong>「免稅對象額（税抜）」是否大於 ¥5,000</strong>，以及商品總數量是否正確。</li>
+                        <li><strong>掃碼進網頁雙重驗證：</strong>若購買件數眾多、擔心店員漏掃，可直接用手機相機掃描收據上的 QR Code 進入 J-TaxRefund 網頁，畫面會直接顯示系統實際抓到的「未稅總額」與「預計退稅額」。</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h4>③ JPrefund（指南針、永旺夢樂城）</h4>
+                    <ul>
+                        <li><strong>結帳完當場掃碼歸戶：</strong>由於 JPrefund 本來就規定必須掃描收據 QR Code（或輸入 20 位交易碼）才能將消費綁定進帳號，<strong>請務必在離開店鋪或商場前就完成掃碼</strong>。</li>
+                        <li><strong>檢查網頁顯示金額：</strong>掃碼歸戶後，網頁會立刻列出該筆交易的未稅金額與退稅額，當場比對是否與您的實際購物內容一致。</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <h4>④ Ocean Tax Refund 歐尚（Animate 安利美特）</h4>
+                    <ul>
+                        <li><strong>當場掃碼查看交易紀錄：</strong>拿到 Animate 的退稅 QR Code 收據後，直接在店外掃碼進入 Ocean 網頁。</li>
+                        <li><strong>確認未稅基數與稅額：</strong>檢查帳戶明細中該筆消費的<strong>「未稅金額」是否達 ¥5,000 門檻</strong>；若發現金額短少，立刻回頭找店員處理。</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 區塊 7: 名古屋中部國際機場 (NGO) 動線與機台比較 -->
+        <section id="ngo-airport" class="content-section">
+            <h2 class="section-title">&lt;名古屋中部國際機場（NGO）離境時的海關掃護照與 Cash Japan 領現動線&gt;</h2>
+
+            <div class="feature-grid-2">
+                <div class="feature-card">
+                    <span class="step-tag">第一階段：托運行李「前」</span>
+                    <h4>海關掃描護照確認（關鍵步驟）</h4>
+                    <p>國泰航空（Cathay Pacific）是從 <strong>第一航廈（T1）</strong>出發，抵達 <strong>第一航廈 3 樓</strong> 國際線出發大廳，在 <strong>E、F 報到櫃檯正前方（C/D 與 E/F 櫃檯之間走道）</strong>找到「稅關 KIOSK（海關自助退稅機台）」。</p>
+                    <p>將護照放置於機台掃描（若機台大排長龍，也可在出發大廳連上機場專用 Wi-Fi <code>Customs_WiFi_For_TaxRefund</code> 密碼 <code>jcustoms</code>，直接用手機開啟 Visit Japan Web 點選「免稅手續」線上完成）。</p>
+                    <ul>
+                        <li><span class="badge badge-green">綠燈（Green / 手續完成）</span>系統已核准帶出境。此時您即可將免稅品放進行李箱，前往航空櫃檯辦理報到與托運行李。</li>
+                        <li><span class="badge badge-red">紅燈（Red / 需確認現物）</span>請帶著所有免稅商品實物與護照，前往海關 KIOSK 機台後方不遠處的「稅關確認場所（海關人工檢查處）」，給海關人員核對商品後才會放行。</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <span class="step-tag">第二階段：通過安檢與出境審查「後」</span>
+                    <h4>Cash Japan 領取日圓現金</h4>
+                    <p>完成報到、隨身行李安檢與日本出境審查（蓋離境章）進入管制區後，才能領取現金：</p>
+                    <ol>
+                        <li><strong>前往位置（第一航廈管制區內）：</strong>通過出境審查進入免稅店區域後向右轉，在護照查驗處附近（往 <strong>19~20 號登機門方向</strong>）設有 5 台 Cash Japan 自助領現機台，而 <strong>20 號登機門（Gate 20）</strong>附近設有 Cash Japan 人工服務櫃檯。</li>
+                        <li><strong>營業時間與金額限制：</strong>
+                            <ul>
+                                <li><strong>營業時間：</strong>第一航廈機台與櫃檯為 <strong>07:00~23:30</strong>（自 2027 年 1 月 19 日起延長至 23:30，完全涵蓋您的下午班機）。</li>
+                                <li><strong>金額上限：</strong>自助機台單筆／累計領現上限為 <strong>10 萬日圓</strong>。若您的退稅總額超過 10 萬日圓，必須前往 19~20 號登機門旁的「人工櫃檯」領取。</li>
+                            </ul>
+                        </li>
+                        <li><strong>支援平台與注意事項：</strong>
+                            <ul>
+                                <li><strong>可領現平台：</strong>僅支援 <strong>Global Blue、J-TaxRefund、JPrefund</strong> 三家（您購買的 Ocean 歐尚／Animate 不支援機場領現，請直接透過手機線上提領至信用卡）。</li>
+                                <li><strong>手續費與前置條件：</strong>現場領取日圓現金會再扣除 <strong>10% 現金處理手續費</strong>（Global Blue 上限 ¥500）；且若是 <strong>JPrefund</strong> 的消費，務必在抵達機台前就先用手機完成網頁註冊並勾選「機場領現」，才能在機台掃護照領錢。</li>
+                            </ul>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+
+            <h3>日本機場的退現金機台有兩種：Cash Japan 和 Self Tax Refund</h3>
+            <div class="callout-box">
+                <div class="callout-title">1. Cash Japan 尾數算法（您在中部的機台）</div>
+                <p><strong>中部國際機場（NGO）</strong> 設置的正是 Cash Japan（紅色機台）。它在扣除手續費後，對零錢的處理相對合理，採 <strong>50 日圓為單位四捨五入</strong>：</p>
+                <ul class="content-list">
+                    <li><strong>尾數 25~74 日圓：</strong>調整為 50 日圓（例如應退 ¥943 → 進位實拿 ¥950）。</li>
+                    <li><strong>尾數 75~99 日圓：</strong>進位至 100 日圓（例如應退 ¥799 → 進位實拿 ¥800）。</li>
+                    <li><strong>尾數 01~24 日圓：</strong>捨去至 0 日圓（例如應退 ¥924 → 捨去實拿 ¥900）。</li>
+                </ul>
+            </div>
+
+            <h3>2. 兩大退現金機台完整比較（Cash Japan vs. Self Tax Refund）</h3>
+            <div class="table-wrapper">
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 20%;">比較項目</th>
+                            <th style="width: 40%;">Cash Japan（紅色機台）</th>
+                            <th style="width: 40%;">Self Tax Refund（藍色機台）</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>設置機場</strong></td>
+                            <td>中部、關西、成田（管制區）、新千歲、福岡、神戶</td>
+                            <td>羽田、那霸、成田（1、2 航廈安檢前大廳）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>零頭尾數處理</strong></td>
+                            <td>以 50 日圓為單位四捨五入（可能多拿也可能是少拿一點）</td>
+                            <td>未滿 100 日圓無條件捨去（應退 ¥999 也只給 ¥900，總額未滿 ¥100 不退）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>手續費率</strong></td>
+                            <td>退稅金額的 10%（約未稅額 0.8%~1%），部分業者有單筆上限 ¥500</td>
+                            <td>固定收取商品未稅金額的 1.1%（整體手續費較高）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>支援退稅平台</strong></td>
+                            <td>Global Blue、J-TaxRefund、JPrefund</td>
+                            <td>J-TaxRefund、JPrefund、Global Tax Free-Planet 等（不支援 Global Blue）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>機台領現上限</strong></td>
+                            <td>自助機台單筆上限 10 萬日圓（超過須改走旁邊人工櫃檯）</td>
+                            <td>—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 區塊 8: 一頁式總表與四階段防呆清單 -->
+        <section id="summary-cards" class="content-section">
+            <h2 class="section-title">📱 五大退稅平台一頁式總表（方便截圖版）</h2>
+
+            <div class="table-wrapper">
+                <table class="styled-table wide-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 12%;">平台名稱</th>
+                            <th style="width: 14%;">對應店家（您的行程）</th>
+                            <th style="width: 18%;">台灣出發前（太太手機）</th>
+                            <th style="width: 19%;">日本店內／當天晚上（太太手機）</th>
+                            <th style="width: 18%;">中部機場 Cash Japan 領現</th>
+                            <th style="width: 19%;">退信用卡建議（玉山熊本熊 JCB）</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Global Blue</strong></td>
+                            <td>スギ藥局</td>
+                            <td><strong>必裝 App</strong> 註冊並綁定熊本熊卡（綁完立刻鎖線上交易）</td>
+                            <td>結帳刷護照後，連先生熱點 30 秒開 App 確認紀錄已同步</td>
+                            <td>支援（扣 10%，上限 ¥500；若已綁 JCB 卡則免領現，實拿 100%）</td>
+                            <td><strong>最推薦退卡</strong>（日圓原幣入帳、店家吸收手續費，完全零損耗）</td>
+                        </tr>
+                        <tr>
+                            <td><strong>J-TaxRefund</strong></td>
+                            <td>Bic Camera、UNIQLO、駿河屋</td>
+                            <td><strong>免註冊</strong>（保留紙本 QR Code 收據即可）</td>
+                            <td>肉眼核對未稅滿 ¥5,000；回飯店用 Wi-Fi 或回台灣 180 天內掃碼處理</td>
+                            <td>支援（扣 10%，無上限；若不想留卡號建議直接機台領現）</td>
+                            <td>可退卡（避開小額刷 Visa）；注意資安，綁完立刻鎖國內外線上交易</td>
+                        </tr>
+                        <tr>
+                            <td><strong>JPrefund</strong></td>
+                            <td>指南針、永旺夢樂城、駿河屋</td>
+                            <td><strong>必上網註冊</strong>（需拍護照＋自拍人臉辨識＋填英文地址）</td>
+                            <td>結帳後<strong>當場連先生熱點</strong>掃收據 QR Code 歸戶並確認金額</td>
+                            <td>支援（扣 10%，無上限；必須先上網歸戶並勾選機場領現才可領）</td>
+                            <td>可退卡（台灣先綁好並上鎖）；或歸戶時直接選「機場領現」</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ocean 歐尚</strong></td>
+                            <td>Animate 安利美特</td>
+                            <td><strong>免註冊</strong>（保留紙本 QR Code 收據即可）</td>
+                            <td>肉眼核對未稅滿 ¥5,000；回飯店或回台灣 180 天內掃碼歸戶</td>
+                            <td><span class="highlight-text">✖️ 不支援</span>（只能線上提領）</td>
+                            <td>離境核准後必須<strong>「手動點擊提領」</strong>；累積多筆一次領省 ¥180 低消</td>
+                        </tr>
+                        <tr>
+                            <td><strong>PIE VAT</strong></td>
+                            <td>（若遇到特定商場／戶外品牌）</td>
+                            <td>可先下載 App 拍護照註冊</td>
+                            <td>結帳後連先生熱點開 App 掃退稅單 QR Code 並拍收據歸戶</td>
+                            <td><span class="highlight-text">✖️ 不支援</span>（只能 App 內線上提領）</td>
+                            <td>離境後於 App 選退信用卡（幣別優先選 JPY 日圓）</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="screenshot-box">
+                <h3 style="margin-top: 0; border-bottom-color: var(--border-color);">✈️ 四階段防呆行動清單（截圖存這段就夠用）</h3>
+                <div class="feature-grid-2" style="margin-bottom: 0;">
+                    <div class="feature-card">
+                        <h4>1. 出發前（台灣家中 Wi-Fi）</h4>
+                        <ul>
+                            <li><strong>太太手機：</strong>註冊 Global Blue App + JPrefund 網頁，綁定熊本熊 JCB 卡；驗證完立刻 <strong>玉山 Wallet 關閉「國內＋國外線上交易」</strong>。關閉太太手機「行動數據漫遊」，但保持台灣 SIM 卡開啟（免費收簡訊）。</li>
+                            <li><strong>先生手機：</strong>確認漫遊開通，備妥個人熱點。</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4>2. 日本購物時（櫃檯與店外）</h4>
+                        <ul>
+                            <li>結帳全用太太實體護照，緊盯紙本明細<strong>「税抜（未稅）」滿 ¥5,000</strong>。</li>
+                            <li>スギ藥局、指南針／永旺、PIE VAT：走出店外請先生開熱點 30 秒，太太用手機即時確認 App／網頁金額無誤；其餘收據收好即可。</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4>3. 名古屋中部機場（T1 離境動線）</h4>
+                        <ul>
+                            <li><strong>托運行李「前」：</strong>3 樓出發大廳 E、F 櫃檯前「稅關 KIOSK」掃太太護照 → 確認 <strong>綠燈</strong> 再去國泰櫃檯托運。</li>
+                            <li><strong>出境審查「後」：</strong>右轉往 19~20 號登機門紅色 Cash Japan 機台，掃太太護照領日圓現鈔（超過 10 萬日圓找旁邊 20 號門人工櫃檯）。</li>
+                        </ul>
+                    </div>
+
+                    <div class="feature-card">
+                        <h4>4. 回台灣後（家中 Wi-Fi）</h4>
+                        <ul>
+                            <li>掃描 J-TaxRefund 與 Ocean (Animate) 收據完成綁卡（綁卡時暫開玉山 Wallet「國外線上交易」，驗證完立刻關掉），並確認 Ocean 有手動按下「提領」。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="back-to-top">
+            <a href="#top">↑ 回到頁面頂部</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
